@@ -1,0 +1,11 @@
+.header__area-logo .site-logo{display:inline-flex;align-items:center;max-width:100%;line-height:1}
+.header__area-logo .site-logo img{display:block;width:220px;max-width:100%;height:auto}
+.tutor-footer__brand .footer-logo{display:block;width:200px;max-width:100%;height:auto}
+/* The horizontal SVG has 26.4 transparent units before its visible edge, out of 426. */
+.header__area-logo .site-logo img,.tutor-footer__brand .footer-logo{transform:translateX(-6.19718310%)}
+.site-logo:focus-visible{outline:3px solid #087eaf;outline-offset:4px;border-radius:4px}
+@media(max-width:767px){
+  .header__area-logo .site-logo img{width:190px}
+  .tutor-footer__brand .footer-logo{width:180px}
+  .banner-list__item-content .banner-list__item-content-inner{padding-top:176px!important}
+}
